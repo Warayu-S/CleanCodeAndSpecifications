@@ -13,7 +13,10 @@ public class BankAccount {
      */
     public void withdraw(int amount) {
         // TODO: amount <= 0  -> throw IllegalArgumentException  (input ภายนอก = exception)
-        // TODO: assert amount <= balance                        (เงื่อนไขภายใน = assert)
+        // TODO: assert amount <= balance (เงื่อนไขภายใน = assert)
         // TODO: balance ลดลงเท่ากับ amount
+        if (amount <= 0) throw new IllegalArgumentException();
+        assert amount <= balance;
+        balance -= amount;
     }
 }
